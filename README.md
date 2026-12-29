@@ -35,7 +35,7 @@
 
 ## 📦 模型文件下载
 
-完整 `.blend` 工程文件已发布在 **[Releases v1.0](https://github.com/TisnanTug/jinan-3d-city-model/releases/tag/v1.0)**，：
+完整 `.blend` 工程文件已发布在 **[Releases v1.0](https://github.com/TisnanTug/jinan-3d-city-model/releases/tag/v1.0)**：
 
 - **[济南市3D建模（Jinan 3D City Model）.blend（777.17 MiB）](https://github.com/TisnanTug/jinan-3d-city-model/releases/download/v1.0/Jinan-3D-City-Model.blend)**
 - **版本**：Blender 5.2+ 直接打开即可浏览（内置晴天 / 晚霞 / 蓝调夜景三套场景）
